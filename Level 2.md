@@ -3,6 +3,8 @@ Username: leviathan2
 
 Password: ERJ9jTYWXE
 
+ssh -p 2223 leviathan2@leviathan.labs.overthewire.org
+
 # Concept - SetUID & ltrace
 ltrace is a command used to intercept system calls to libraries and displays them. For this level, if we viewed the available files in Leviathan1, we'll see that we have a setUID file called check. If you're not familiar with the concept, a SetUID file allows you to have extra permissions to either read or execute a file. 
 
