@@ -23,13 +23,13 @@ cd ./.backup
 ls -a
 
 
-You'll find a file named bookmarks.html. I tried viewing its contents but it turned out to be a lot of text. So, instead I searched for what we need: password for levathian1.
+You'll find a file named bookmarks.html. I tried viewing its contents but it turned out to be a lot of text. So, instead I searched for what we need: password for leviathan1.
 
 
-grep "levathian1" bookmarks.html
+grep "leviathan1" bookmarks.html
 
 
-This command searches for the string levathian1 in the file bookmarks.html.
+This command searches for the string leviathan1 in the file bookmarks.html.
 
 
 You'll get the output
