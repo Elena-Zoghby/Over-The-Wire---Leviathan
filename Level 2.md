@@ -11,7 +11,11 @@ ltrace is a command used to intercept system calls to libraries and displays the
 So you should have developed the idea of what we're going to do to reach Leviathan2🔎
 
 # Solution
-At first, make sure you're logged into leviathan1. 
+At first, make sure you're logged into leviathan1 using ssh -p 2223 leviathan1@leviathan.labs.overthewire.org and the password PiXaSWQqHq
+
+
+Commands to solve the level:
+
 
 ls
 
