@@ -37,6 +37,9 @@ By these commands, we would have made it executable and run it. You'll get the $
 
 <img width="323" height="143" alt="image" src="https://github.com/user-attachments/assets/47e62b55-b83c-40b0-94c6-7cbc15c02eee" />
 
+Let's try to login into leviathan7 just to see if there is anything more:
+
+<img width="747" height="185" alt="image" src="https://github.com/user-attachments/assets/d8c00ad5-b491-445e-88d2-45a16956a971" />
 
 
-# Voila! 🎉
+# CONGRATULATIONS!😍😊💕😋🎀🎉✌
